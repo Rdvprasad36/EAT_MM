@@ -13,3 +13,20 @@ Ran 7 tests in 0.005s
 
 OK
 ```
+
+## 2027-01-02 19:01 | T2
+- Did: Finalised research gap, RQs, objectives, hypotheses H1-H3, shared authority/temporal semantics (inclusive valid_to, recorded_at vs approved_at, human-approval override), and fair baselines (B1_bm25, B1_vector, B2, B3_tiebreak, B3_abstain, B4, EATMM) in docs/REQUIREMENTS.md; ticked T2 in docs/TASKS.md
+- Why: Lock defensible research design and fair baseline rules before benchmark and implementation
+- Files changed:
+```
+M docs/REQUIREMENTS.md
+ M docs/TASKS.md
+```
+- Check: `python -m unittest` -> **PASS** (exit 0)
+```
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.004s
+
+OK
+```

@@ -6,7 +6,7 @@
 ## P1 Research
 - [ ] T1 [YOU] Read at least 15 related works, fill LITERATURE.md. Agent may help find and summarise;
   every citation must be opened and verified by you.
-- [ ] T2 Finalise questions and hypotheses in REQUIREMENTS.md. Get the guide's approval.
+- [x] T2 Finalise questions and hypotheses in REQUIREMENTS.md. Get the guide's approval.
 
 ## P2 Benchmark (before changing the method)
 - [ ] T3 [YOU] Collect at least 30 real public documents with old and new versions (academic rules,
