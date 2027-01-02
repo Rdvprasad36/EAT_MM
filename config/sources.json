@@ -1,0 +1,8 @@
+{
+  "hr_portal": {"annual_leave": 3},
+  "registrar": {"min_attendance": 3},
+  "product_team": {"warranty": 3},
+  "dept_memo": {"annual_leave": 2},
+  "email": {},
+  "web": {}
+}

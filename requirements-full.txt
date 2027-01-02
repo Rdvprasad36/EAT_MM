@@ -1,0 +1,5 @@
+# Optional extensions (tasks T10-T13). Install CPU-only torch first, see README.
+sentence-transformers
+faiss-cpu
+pymupdf
+streamlit
