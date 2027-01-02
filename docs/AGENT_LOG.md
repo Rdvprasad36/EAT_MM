@@ -30,3 +30,19 @@ Ran 7 tests in 0.004s
 
 OK
 ```
+
+## 2027-01-02 19:06 | T1
+- Did: Populated docs/LITERATURE.md with student-provided 9-paper core review, 7 verified supplementary papers (16 total), comparison table, research gap, and clean arXiv references
+- Why: Support student's T1 literature review; left T1 checkbox unticked pending student reading verification and guide P1 gate approval
+- Files changed:
+```
+M docs/LITERATURE.md
+```
+- Check: `python -m unittest` -> **PASS** (exit 0)
+```
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.005s
+
+OK
+```
